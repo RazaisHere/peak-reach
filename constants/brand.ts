@@ -1,0 +1,1 @@
+export const LOGO_PATH = "/AE915E71-D70F-4D19-A829-E23E48E6FE12.webp";

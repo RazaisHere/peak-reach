@@ -1,0 +1,36 @@
+"use client";
+
+import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
+import Link from "next/link";
+
+import { CtaPanel } from "@/components/shared/cta-panel";
+import { MagneticButton } from "@/components/shared/magnetic-button";
+
+export function ContactCTA() {
+  return (
+    <CtaPanel id="contact-cta">
+      <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-foreground/80">
+        <Sparkles className="h-3.5 w-3.5 text-neon" />
+        Your growth starts with a conversation
+      </div>
+
+      <h2 className="mt-6 font-display text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl lg:text-[64px]">
+        Ready to <span className="text-gradient">Accelerate Your Growth?</span>
+      </h2>
+      <p className="mx-auto mt-6 max-w-xl text-lg text-foreground/75">
+        Let&apos;s discuss how Peak Reach Digital can help your business achieve measurable success.
+      </p>
+
+      <div className="mt-10 flex flex-wrap justify-center gap-3">
+        <MagneticButton>
+          <Link href="#contact-form" className="btn-primary text-base">
+            Schedule a Call <ArrowRight className="h-4 w-4" />
+          </Link>
+        </MagneticButton>
+        <Link href="#contact-form" className="btn-ghost hover:bg-white/5">
+          Request a Proposal <ArrowUpRight className="h-4 w-4" />
+        </Link>
+      </div>
+    </CtaPanel>
+  );
+}
